@@ -3,6 +3,7 @@ pymupdf>=1.26          # étapes 1-2 : lecture des PDF et extraction du texte
 langchain-text-splitters>=1.0   # étape 3 : chunking
 ollama>=0.6            # étapes 4 et 8 : client Python pour Ollama (embeddings + LLM)
 chromadb>=1.0          # étape 5 : vector store
-streamlit>=1.50        # interface
+streamlit==1.50.0      # interface (version Tornado, stable sous Windows)
 pandas>=2.2            # tableaux de l'interface
 python-dotenv>=1.0     # lecture du fichier .env
+pytest>=8.0            # tests unitaires (tests/test_rag.py)
