@@ -1,0 +1,8 @@
+# Assistant RAG — Tourisme en Tunisie (testé avec Python 3.11 à 3.13)
+pymupdf>=1.26          # étapes 1-2 : lecture des PDF et extraction du texte
+langchain-text-splitters>=1.0   # étape 3 : chunking
+ollama>=0.6            # étapes 4 et 8 : client Python pour Ollama (embeddings + LLM)
+chromadb>=1.0          # étape 5 : vector store
+streamlit>=1.50        # interface
+pandas>=2.2            # tableaux de l'interface
+python-dotenv>=1.0     # lecture du fichier .env
